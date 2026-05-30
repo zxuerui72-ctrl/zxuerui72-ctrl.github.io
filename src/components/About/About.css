@@ -1,0 +1,149 @@
+.about {
+  padding: 128px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.about__header {
+  margin-bottom: 96px;
+}
+
+.about__title {
+  margin-top: 24px;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--bento-gap);
+  margin-bottom: var(--bento-gap);
+}
+
+.about__story {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about__stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.about__stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.about__stat-label {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.about__stat-divider {
+  width: 1px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.about__avatar-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.about__tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--bento-gap);
+  margin-bottom: var(--bento-gap);
+}
+
+.about__tech-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.about__tech-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: rgba(189, 194, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about__philosophy {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--bento-gap);
+  margin-bottom: var(--bento-gap);
+}
+
+.about__philosophy-card {
+  padding: 32px;
+}
+
+.about__philosophy-title {
+  font-size: 24px;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.about__quote {
+  padding: 80px 32px;
+  text-align: center;
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.about__quote-text {
+  font-style: italic;
+  margin-bottom: 24px;
+}
+
+.about__quote-label {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin-bottom: 48px;
+}
+
+.about__quote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  color: var(--background);
+  padding: 16px 40px;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: transform var(--transition-base);
+}
+
+.about__quote-btn:hover {
+  transform: scale(1.05);
+}
+
+@media (min-width: 768px) {
+  .about__grid {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .about__tech-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .about__philosophy {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

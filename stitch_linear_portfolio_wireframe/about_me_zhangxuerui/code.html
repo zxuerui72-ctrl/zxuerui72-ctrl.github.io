@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About | ZHANGXUERUI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100;300;400;500;600;700;800;900&display=swap");
+body {
+    background-color: #121319;
+    color: #e4e1eb;
+    overflow-x: hidden;
+    font-family: "Geist", sans-serif
+    }
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1)
+    }
+.glass-card:hover {
+    transform: translatey(-4px);
+    border-color: rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05)
+    }
+.top-highlight {
+    position: relative
+    }
+.top-highlight::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.2) 50%, rgba(255, 255, 255, 0.05) 100%)
+    }
+.spotlight {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(189, 194, 255, 0.08) 0%, rgba(189, 194, 255, 0) 70%);
+    pointer-events: none;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s, height 0.3s
+    }
+.custom-cursor {
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999
+    }
+.custom-cursor-ring {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease-out
+    }
+.noise-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    opacity: 0.03;
+    pointer-events: none;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAryNwpeMznhCJ7KwFom7PvsxvD728t4k-XoNoB7BhqLscamqoRpGFT5kADH_wEkTye8JWCiGRSYXw4VUm9shDhRwgICNTRYLDgDuTlsgIxkBzoeZFI6qGvM6rbagidSxjo7t7-2H56al4hfuVY0QurMc80Gn5e7coz-Iwat2Jbh8uFGs_GIXW9SQq7PKe16aR5Y_3riMbACiE2VZVtEgy3zXr4gCS1-gqSAS3HRptQ6xxLti1gKwTG4VA9eiz1YWiM8om8HKw0rTE)
+    }
+.grid-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 60px 60px
+    }
+@keyframes float {
+    0% {
+        transform: translate(0, 0) scale(1);
+        } 33% {
+        transform: translate(30px, -50px) scale(1.1);
+        } 66% {
+        transform: translate(-20px, 20px) scale(0.9);
+        } 100% {
+        transform: translate(0, 0) scale(1);
+        }
+    }
+.ambient-blob {
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: #5e6ad2;
+    filter: blur(120px);
+    opacity: 0.05;
+    border-radius: 50%;
+    z-index: -1;
+    animation: float 20s infinite ease-in-out
+    }
+.reveal-text {
+    mask-image: linear-gradient(to right, white, white, transparent);
+    mask-size: 200% 100%;
+    animation: reveal 1.5s forwards cubic-bezier(0.16, 1, 0.3, 1)
+    }
+@keyframes reveal {
+    from {
+        mask-position: 100% 0;
+        opacity: 0;
+        transform: translateY(20px);
+        } to {
+        mask-position: 0% 0;
+        opacity: 1;
+        transform: translateY(0);
+        }
+    }</style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#bdc2ff",
+                      "on-surface-variant": "#c6c5d5",
+                      "on-tertiary": "#2f3131",
+                      "error-container": "#93000a",
+                      "primary-fixed": "#dfe0ff",
+                      "background": "#121319",
+                      "on-secondary": "#2f3131",
+                      "on-secondary-fixed-variant": "#454747",
+                      "on-secondary-container": "#b4b5b5",
+                      "secondary": "#c6c6c7",
+                      "on-background": "#e4e1eb",
+                      "secondary-container": "#454747",
+                      "on-tertiary-fixed-variant": "#464747",
+                      "error": "#ffb4ab",
+                      "on-primary-fixed-variant": "#2e3aa2",
+                      "inverse-primary": "#4854bb",
+                      "surface-dim": "#121319",
+                      "surface-container-low": "#1b1b22",
+                      "outline-variant": "#454652",
+                      "on-tertiary-container": "#fcfbfb",
+                      "tertiary-fixed": "#e3e2e2",
+                      "on-surface": "#e4e1eb",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "on-primary-fixed": "#000965",
+                      "outline": "#908f9e",
+                      "on-primary-container": "#fdfaff",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "surface-container-high": "#292930",
+                      "secondary-fixed": "#e2e2e2",
+                      "surface-variant": "#34343b",
+                      "surface-container-lowest": "#0d0e14",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "inverse-surface": "#e4e1eb",
+                      "surface-container-highest": "#34343b",
+                      "on-primary": "#121f8b",
+                      "on-error": "#690005",
+                      "surface-container": "#1f1f26",
+                      "surface": "#121319",
+                      "on-error-container": "#ffdad6",
+                      "tertiary": "#c7c6c6",
+                      "surface-bright": "#393840",
+                      "tertiary-fixed-dim": "#c7c6c6",
+                      "primary-container": "#5e6ad2",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "tertiary-container": "#737474",
+                      "inverse-on-surface": "#303037",
+                      "primary": "#bdc2ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin": "40px",
+                      "bento-gap": "16px",
+                      "gutter": "24px",
+                      "container-width": "1200px"
+              },
+              "fontFamily": {
+                      "headline-xl": ["Geist"],
+                      "body-md": ["Geist"],
+                      "label-md": ["Geist"],
+                      "body-lg": ["Geist"],
+                      "headline-lg": ["Geist"],
+                      "headline-md": ["Geist"]
+              },
+              "fontSize": {
+                      "headline-xl": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background selection:bg-primary selection:text-on-primary">
+<div class="noise-bg"></div>
+<div class="grid-bg"></div>
+<div class="ambient-blob top-[-100px] left-[-100px]"></div>
+<div class="ambient-blob bottom-[-200px] right-[-100px]" style="animation-delay: -5s;"></div>
+<div class="spotlight" id="spotlight"></div>
+<div class="custom-cursor hidden md:block" id="cursor"></div>
+<div class="custom-cursor-ring hidden md:block" id="cursor-ring"></div>
+<!-- Navigation Shell -->
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 w-[calc(100%-80px)] max-w-[1200px] rounded-full border border-white/10 bg-surface/60 backdrop-blur-[20px] shadow-xl flex justify-between items-center px-8 py-3 z-50">
+<div class="font-headline-md text-headline-md tracking-tighter text-on-surface font-bold">ZHANGXUERUI</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#">Works</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:scale-105 active:scale-95 transition-all duration-300 shadow-[0_0_20px_rgba(189,194,255,0.3)]">Contact Me</button>
+</nav>
+<main class="relative z-10 pt-48 pb-24 px-margin max-w-[1200px] mx-auto">
+<!-- Hero Section -->
+<header class="mb-24">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 mb-6">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">About Me</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl reveal-text mb-8">The Architect <br/><span class="text-primary-container">Behind the Code</span></h1>
+</header>
+<!-- Main Narrative Bento -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-bento-gap mb-bento-gap">
+<!-- Story Card -->
+<section class="md:col-span-8 glass-card rounded-xl p-10 top-highlight flex flex-col justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md mb-6">Digital Craftsmanship</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        I operate at the precise intersection where high-fidelity design meets robust engineering. As a digital architect, my mission is to transform abstract concepts into tangible digital experiences that feel as solid as physical architecture.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        With a background that balances the creative and the technical, I don't just build websites; I engineer systems. Every line of code is a structural beam, every pixel a deliberate choice in the service of clarity and purpose.
+                    </p>
+</div>
+<div class="mt-12 flex gap-4">
+<div class="flex flex-col">
+<span class="text-primary font-bold text-headline-md">5+</span>
+<span class="text-on-surface-variant font-label-md">Years Exp</span>
+</div>
+<div class="w-px h-full bg-white/10 mx-4"></div>
+<div class="flex flex-col">
+<span class="text-primary font-bold text-headline-md">40+</span>
+<span class="text-on-surface-variant font-label-md">Deployments</span>
+</div>
+</div>
+</section>
+<!-- Portrait Placeholder -->
+<div class="md:col-span-4 glass-card rounded-xl overflow-hidden group">
+<img alt="Portrait" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="A professional, artistic portrait of a male digital architect with a focused and serene expression. The setting is a darkened studio with sharp, dramatic indigo rim lighting that emphasizes a modern, technical aesthetic. The background features subtle digital bokeh and light streaks in deep blue and purple tones, perfectly matching a premium dark-mode portfolio theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuIM22jsPtWuOLQcYh9L2kgm-b4hYIy_DOZWya17LCyXab1kPltE9WDRU9P9qbwOO3IKGotPFfpohp3CLKEugGE6RGclFRFsW74ZKPz97ZNgUzQ_EhOjVyBArh6YONf6yJUzyZqEhyyj4o4eblpw9vgtC94zpYWx_zY7IR4_LDSmYjC99oxF118KrLaIUcjAmK6EZSObnHRvGXjqUmFP_cABIXgaCKUsuDjR3hlCZ9Vm11m5ZOVRLZQ8EgrOS9SHUKGyGva-pNS0U"/>
+</div>
+</div>
+<!-- Tech Stack Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-bento-gap mb-bento-gap">
+<div class="glass-card rounded-xl p-6 top-highlight flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">code</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Next.js</span>
+</div>
+<div class="glass-card rounded-xl p-6 top-highlight flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">terminal</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">TypeScript</span>
+</div>
+<div class="glass-card rounded-xl p-6 top-highlight flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">view_in_ar</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Three.js</span>
+</div>
+<div class="glass-card rounded-xl p-6 top-highlight flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Tailwind CSS</span>
+</div>
+</section>
+<!-- Philosophy Section -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-bento-gap">
+<div class="glass-card rounded-xl p-8 top-highlight">
+<h3 class="font-headline-md text-[24px] mb-4 text-primary">Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Accuracy in execution is non-negotiable. I believe that the smallest details define the integrity of the whole system.
+                </p>
+</div>
+<div class="glass-card rounded-xl p-8 top-highlight">
+<h3 class="font-headline-md text-[24px] mb-4 text-primary">Minimalism</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Clarity over decoration. By removing the unnecessary, I create space for what truly matters: the user's intent.
+                </p>
+</div>
+<div class="glass-card rounded-xl p-8 top-highlight">
+<h3 class="font-headline-md text-[24px] mb-4 text-primary">Purpose</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Every interaction must serve a goal. If it doesn't solve a problem or enhance understanding, it shouldn't exist.
+                </p>
+</div>
+</div>
+<!-- Quote / Action -->
+<section class="mt-24 text-center glass-card rounded-xl py-20 px-8 border-dashed border-white/20">
+<h2 class="font-headline-lg text-headline-lg mb-6 italic">"Engineering is not just how it works, but how it lasts."</h2>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-12">Looking for a collaboration?</p>
+<a class="inline-flex items-center gap-3 bg-white text-background px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform" href="#">
+                Start a Project
+                <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-12 px-margin border-t border-white/5 mt-24">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto gap-8">
+<div class="font-headline-md text-headline-md text-on-surface font-bold tracking-tighter">ZHANGXUERUI</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md" href="#">Layers</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md" href="#">Email</a>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant">© 2024 ZHANGXUERUI. All rights reserved.</div>
+</div>
+</footer>
+<script>
+        // Custom Cursor & Spotlight Effect
+        const spotlight = document.getElementById('spotlight');
+        const cursor = document.getElementById('cursor');
+        const cursorRing = document.getElementById('cursor-ring');
+
+        document.addEventListener('mousemove', (e) => {
+            const { clientX, clientY } = e;
+            
+            // Update Spotlight
+            spotlight.style.left = clientX + 'px';
+            spotlight.style.top = clientY + 'px';
+            
+            // Update Custom Cursor
+            cursor.style.left = clientX + 'px';
+            cursor.style.top = clientY + 'px';
+            
+            // Smooth ring follow
+            requestAnimationFrame(() => {
+                cursorRing.style.left = clientX + 'px';
+                cursorRing.style.top = clientY + 'px';
+            });
+        });
+
+        // Interactive hover for bento cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                cursorRing.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                cursorRing.style.borderColor = 'rgba(189, 194, 255, 0.4)';
+            });
+            card.addEventListener('mouseleave', () => {
+                cursorRing.style.transform = 'translate(-50%, -50%) scale(1)';
+                cursorRing.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+            });
+        });
+    </script>
+</body></html>

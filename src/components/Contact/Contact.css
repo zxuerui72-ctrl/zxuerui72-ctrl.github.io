@@ -1,0 +1,175 @@
+.contact {
+  padding: 128px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contact__header {
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.contact__title {
+  margin-bottom: 24px;
+}
+
+.contact__subtitle {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--bento-gap);
+}
+
+.contact__form-card {
+  padding: 32px;
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.contact__form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.contact__textarea {
+  resize: none;
+}
+
+.contact__submit {
+  align-self: flex-start;
+  width: 100%;
+}
+
+.contact__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bento-gap);
+}
+
+.contact__social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--bento-gap);
+}
+
+.contact__social-card {
+  padding: 24px;
+}
+
+.contact__social-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 100px;
+}
+
+.contact__social-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+  transition: transform var(--transition-base);
+}
+
+.contact__social-link:hover .contact__social-icon {
+  transform: scale(1.1);
+}
+
+.contact__availability {
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact__pulse {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.contact__pulse-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--primary);
+  opacity: 0.75;
+  animation: ping 1.5s infinite;
+}
+
+.contact__pulse-dot {
+  position: relative;
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+@keyframes ping {
+  0% { transform: scale(1); opacity: 0.75; }
+  75%, 100% { transform: scale(2); opacity: 0; }
+}
+
+.contact__banner {
+  padding: 0;
+  height: 256px;
+  overflow: hidden;
+}
+
+.contact__banner .bento-card__content {
+  height: 100%;
+  position: relative;
+}
+
+.contact__banner-content {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .contact__header {
+    text-align: left;
+  }
+
+  .contact__subtitle {
+    margin: 0;
+  }
+
+  .contact__grid {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .contact__form-card {
+    grid-column: span 8;
+    order: 1;
+  }
+
+  .contact__sidebar {
+    grid-column: span 4;
+    order: 2;
+  }
+
+  .contact__banner {
+    grid-column: span 12;
+    order: 3;
+  }
+
+  .contact__form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact__submit {
+    width: auto;
+  }
+}

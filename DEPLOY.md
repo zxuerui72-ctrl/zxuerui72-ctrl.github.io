@@ -2,13 +2,13 @@
 
 ## 站点地址
 
-本项目为 **Project site**（仓库名 `riahello.github.io`），上线后访问：
+本项目为 **Project site**（仓库名 `zxuerui72-ctrl.riahello.github.io`），上线后访问：
 
-**https://zxuerui72-ctrl.github.io/riahello.github.io/**
+**https://zxuerui72-ctrl.github.io/zxuerui72-ctrl.riahello.github.io/**
 
 ## 在 GitHub 上开启 Pages（仅需一次）
 
-1. 打开仓库：https://github.com/zxuerui72-ctrl/riahello.github.io  
+1. 打开仓库：https://github.com/zxuerui72-ctrl/zxuerui72-ctrl.riahello.github.io  
 2. **Settings** → **Pages**  
 3. **Build and deployment** → **Source** 选 **Deploy from a branch**  
 4. **Branch** 选 `main`，**Folder** 选 **`/docs`**  
@@ -39,7 +39,7 @@ git push origin main
 
 | 项 | 值 |
 |----|-----|
-| `vite.config.js` `base` | `/riahello.github.io/`（生产构建） |
+| `vite.config.js` `base` | `/zxuerui72-ctrl.riahello.github.io/`（生产构建） |
 | 构建输出目录 | `docs/` |
 | 入口文件 | `docs/index.html` |
 

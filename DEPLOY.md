@@ -1,31 +1,31 @@
 # GitHub Pages 部署说明
 
-## 站点地址
+## 站点类型与地址
 
-本项目为 **Project site**（仓库名 `zxuerui72-ctrl.gihub.io`），上线后访问：
+仓库名 **`zxuerui72-ctrl.github.io`** 属于 GitHub **用户/组织主页**（User site），不是 Project site。
 
-**https://zxuerui72-ctrl.github.io/zxuerui72-ctrl.gihub.io/**
+上线后根地址为（无仓库名路径后缀）：
+
+**https://zxuerui72-ctrl.github.io/**
 
 ## 在 GitHub 上开启 Pages（仅需一次）
 
-1. 打开仓库：https://github.com/zxuerui72-ctrl/zxuerui72-ctrl.gihub.io  
-2. **Settings** → **Pages**  
-3. **Build and deployment** → **Source** 选 **Deploy from a branch**  
-4. **Branch** 选 `main`，**Folder** 选 **`/docs`**  
-5. 点击 **Save**  
-6. 等待 1–3 分钟，页面顶部会显示站点 URL  
+1. 打开：https://github.com/zxuerui72-ctrl/zxuerui72-ctrl.github.io/settings/pages  
+2. **Build and deployment** → **Source** → **Deploy from a branch**  
+3. **Branch**：`main`，**Folder**：`/docs`  
+4. **Save**，等待 1–3 分钟  
 
 参考：[Configuring a publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-## 本地构建并更新 `docs`
+## 本地构建 `docs`
 
 ```bash
 npm run build:pages
 ```
 
-会将 Vite 产物输出到 `docs/`，并写入 `.nojekyll`（避免 Jekyll 处理失败）。
+输出到 `docs/`，并生成 `.nojekyll`。
 
-## 推送到 GitHub
+## 推送
 
 ```bash
 git add -A
@@ -33,14 +33,13 @@ git commit -m "Update GitHub Pages build"
 git push origin main
 ```
 
-推送后 GitHub 会自动用 `main` 分支下的 `docs/` 目录发布。
-
 ## 配置说明
 
 | 项 | 值 |
 |----|-----|
-| `vite.config.js` `base` | `/zxuerui72-ctrl.gihub.io/`（生产构建） |
-| 构建输出目录 | `docs/` |
-| 入口文件 | `docs/index.html` |
+| 仓库 | `zxuerui72-ctrl/zxuerui72-ctrl.github.io` |
+| `vite.config.js` `base` | `/`（用户主页） |
+| 发布目录 | `docs/` |
+| 入口 | `docs/index.html` |
 
-本地开发仍使用 `npm run dev`（`base` 为 `/`）。
+本地开发：`npm run dev`
